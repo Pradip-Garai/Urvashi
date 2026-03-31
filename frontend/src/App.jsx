@@ -39,7 +39,7 @@ function App() {
     setLoading(true)
 
     try {
-      const response = await axios.post('http://localhost:5000/urvashi/chat', {
+      const response = await axios.post('https://urvashi-mu.vercel.app/urvashi/chat', {
         loveMessage: message
       })
 
