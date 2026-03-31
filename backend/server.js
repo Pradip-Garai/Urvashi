@@ -10,8 +10,11 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 app.use("/urvashi",Router);
+app.get('/',(req,res)=>{
+    res.send("Hello World");
+});
 
 
 app.listen(PORT,()=>{
-    console.log(`Server Running at http://localhost:${PORT}`);
+    
 })
